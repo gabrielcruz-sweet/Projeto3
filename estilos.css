@@ -1,0 +1,64 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Times New Roman", Times, serif;
+  background-color: #f1f5f9;
+  color: #1e293b;
+  line-height: 1.65;
+  padding: 40px 20px;
+}
+
+.container {
+  max-width: 820px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  padding: 36px 40px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+  border-top: 6px solid #2563eb;
+}
+
+h1 {
+  font-size: 1.9rem;
+  color: #0f172a;
+  margin-bottom: 12px;
+  letter-spacing: -0.5px;
+}
+
+h2 {
+  font-size: 1.3rem;
+  color: #2563eb;
+  margin-top: 28px;
+  margin-bottom: 12px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+p {
+  margin-bottom: 14px;
+  font-size: 1.05rem;
+  color: #334155;
+}
+
+.intro-resumo {
+  background-color: #eff6ff;
+  border-left: 4px solid #2563eb;
+  padding: 12px 16px;
+  border-radius: 0 8px 8px 0;
+  color: #1e3a8a;
+  font-weight: 500;
+}
+
+.nota-consola {
+  margin-top: 28px;
+  padding: 12px 16px;
+  background-color: #f8fafc;
+  border: 1px dashed #cbd5e1;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  color: #475569;
+}
