@@ -7,8 +7,8 @@
 <body>
 
   <script>
-	let repetir = true;
-	while{
+	let repetir;
+	do{
 		let a = Number(prompt("Valor de a: "));
 		if (a === 0){
 			alert("o valor tem de ser diferente de 0")
@@ -25,7 +25,7 @@
 		}
 		}	
 		repetir = confirm("Deseja fazer outro càlculo");
-	}
+	} while (repetir === true);
   </script>
 </body>
 </html>
